@@ -13,16 +13,6 @@ conda env create -f environment.yml
 conda activate BC_tracking
 ```
 
-To update an existing environment after pulling changes:
-
-```bash
-conda env update -f environment.yml --prune
-```
-
-Alternatively, use Python 3.12 with `python -m pip install -r requirements.txt`
-and install Starcode separately on your `PATH`. The Python dependencies are
-Biopython, pandas, NumPy, matplotlib, PyYAML (for legacy configs), Plotly, and
-python-dotenv. Starcode is required when barcode collapsing is enabled.
 
 ## Configure and run
 
