@@ -2,6 +2,7 @@
 
 A FASTA/FASTQ analysis toolkit for extracting barcodes between known flanking
 sequences, quantifying diversity, and comparing barcode abundance across samples.
+HW: This was created to track 96 barcodes over time when subjected to different conditions. You define the barcodes you need to track in a csv file, and you can put them into groups there, then you run this on the raw fastq data and it give you an interactive HTML graph of how abundant those barcodes are over time.
 
 ## Install
 
